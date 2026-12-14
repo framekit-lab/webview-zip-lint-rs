@@ -1,0 +1,14 @@
+[package]
+name = "webview-zip-lint"
+version = "0.1.0"
+edition = "2021"
+description = "Zero-dependency pre-package linter for static web ZIP archives embedded in Android WebView containers: root index.html checks, nested dist/ detection, root-relative asset path auditing, offline CDN detection, and size budgets."
+license = "MIT"
+homepage = "https://wrapmyweb.com/zip-to-apk"
+repository = "https://github.com/framekit-lab/webview-zip-lint-rs"
+documentation = "https://docs.rs/webview-zip-lint"
+readme = "README.md"
+keywords = ["android", "webview", "zip", "apk", "validator"]
+categories = ["development-tools", "web-programming"]
+
+[dependencies]
